@@ -27,7 +27,7 @@ Bienvenue sur le Wiki du projet de simulation de course de Formule 1, réalisé 
 - Communication inter-machines via sockets.
 
 ### Installation et utilisation
-Pour plus de détails sur l'installation et l'exécution du projet, consultez le fichier README.md
+Pour plus de détails sur l'installation et l'exécution du projet, consultez le fichier [README.md](https://github.com/NathanColson/OS-2-Projet-F1/blob/main/README.md)
 
 ### Remerciements
 Un grand merci aux professionnels et mentors qui nous ont aidés à comprendre les concepts complexes et à mener à bien ce projet dans les temps impartis.
