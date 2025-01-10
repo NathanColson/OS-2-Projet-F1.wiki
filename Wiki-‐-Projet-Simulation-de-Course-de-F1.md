@@ -4,8 +4,13 @@ Bienvenue sur le Wiki du projet de simulation de course de Formule 1, réalisé 
 
 ## Contenu
 
+### Lien vers l'énoncé
+- [Projet_2TI_Janvier_2025.docx](https://github.com/user-attachments/files/18376577/Projet_2TI_Janvier_2025.docx)
+
+
 ### Lien vers les consignes
-- [[Consignes du projet](https://example.com/consignes)](https://example.com/consignes)
+- [consignes_projet (1).docx](https://github.com/user-attachments/files/18376572/consignes_projet.1.docx)
+
 
 ### Rapport final
 - [[Rapport de projet (PDF)](https://github.com/username/grandPrix/report.pdf)](https://github.com/username/grandPrix/report.pdf)
