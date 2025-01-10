@@ -9,7 +9,7 @@ Bienvenue sur le Wiki du projet de simulation de course de Formule 1, réalisé 
 
 
 ### Lien vers les consignes
-- [consignes_projet (1).docx](https://github.com/user-attachments/files/18376572/consignes_projet.1.docx)
+- [consignes_projet.docx](https://github.com/user-attachments/files/18376572/consignes_projet.1.docx)
 
 
 ### Rapport final
