@@ -20,7 +20,7 @@ Bienvenue sur le Wiki du projet de simulation de course de Formule 1, réalisé 
 - Brico Nathan
 - Colson Nathan
 - Clarembaux Robin
-- Jones Cyan
+- Jones Cian
 
 ### Fonctionnalités principales du projet
 - Simulation de courses avec performances aléatoires.
